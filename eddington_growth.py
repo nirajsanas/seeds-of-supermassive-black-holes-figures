@@ -1,15 +1,3 @@
-"""Recreate the idealized Eddington-limited black-hole growth plot.
-
-Reconstructed from the equation, assumptions and figure caption in the
-seminar report. It assumes continuous accretion with fixed radiative
-efficiency (epsilon = 0.1) and Eddington ratio (lambda_Edd = 1), represented
-by a Salpeter e-folding time of 50 Myr.
-
-The growth model is M(t) = M_seed * exp(t / t_Sal).
-Source for the classical accretion timescale: Salpeter (1964), ApJ, 140,
-796-800. https://doi.org/10.1086/147973
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 
