@@ -1,14 +1,3 @@
-"""Plot the maximum black-hole remnant masses reported by Mapelli (2016).
-
-This is an author-generated summary of the reported maxima for the simulated
-cluster samples, not a reproduction or digitisation of a figure in the paper.
-The values refer to final black-hole remnants, not the more massive principal
-stellar collision products before collapse.
-
-Source: Mapelli, M. (2016), MNRAS, 459, 3432-3446.
-https://doi.org/10.1093/mnras/stw869
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 
