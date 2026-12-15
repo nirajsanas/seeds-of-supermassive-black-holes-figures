@@ -1,11 +1,3 @@
-"""Recreate the fixed-density Jeans-mass scaling plot used in the report.
-
-The plot shows M_J / M_J(200 K) = (T / 200 K)^(3/2) over 100--1000 K.
-It is an analytic scaling at fixed density, not a comparison between the
-actual densities or Jeans masses of minihaloes and atomic-cooling haloes.
-The plotting setup is adapted from the available jeans_mass_temperature.py script.
-"""
-
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -39,7 +31,6 @@ ax.tick_params(axis="both", direction="in", labelsize=18)
 for spine in ax.spines.values():
     spine.set_color("black")
 ax.grid(False)
-
 fig.tight_layout()
 fig.savefig("figures/jeans_scaling.png", dpi=170, bbox_inches="tight", facecolor="white")
 plt.close(fig)
